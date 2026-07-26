@@ -1,5 +1,7 @@
 # MinerU Bench Viewer
 
+线上：<https://1120040377.github.io/mineru-test/>
+
 Vue 3 + Vite 的本地测评结果工作台。数据来自仓库根目录的 `results/`、
 `reports/`、`manifests/` 和 `docs/`，不在前端手工维护指标。
 

@@ -15,6 +15,8 @@ MinerU 的基线测试、容量测试与参数调优工具包，附一轮完整�
 [docs/server-deployment-log.md](docs/server-deployment-log.md)，可复用步骤见
 [docs/server-deployment-guide.md](docs/server-deployment-guide.md)。
 
+**结果网站：<https://1120040377.github.io/mineru-test/>**
+
 最终结论见 [reports/final-report.md](reports/final-report.md)，每条结论到原始
 文件的反查见 [reports/conclusion-index.csv](reports/conclusion-index.csv)。
 
@@ -41,10 +43,21 @@ MinerU 的基线测试、容量测试与参数调优工具包，附一轮完整�
 
 ## 结果网站
 
+<https://1120040377.github.io/mineru-test/>
+
 `web/` 是一个只读的结果浏览器，数据全部由 `scripts/build_site.py` 从 `results/`
-扫描生成，前端不手写任何指标。推送到 `main` 后由
-[.github/workflows/pages.yml](.github/workflows/pages.yml) 在 CI 里重建并部署到
-GitHub Pages，构建产物不入库。
+扫描生成，前端不手写任何指标。四个页面分别是总览（推荐配置与调用方式对比）、
+实验用例、对比分析、容量规划（按文档构成实时算产能）与结论报告。
+
+推送到 `main` 或 `master` 后由
+[.github/workflows/pages.yml](.github/workflows/pages.yml) 在 CI 里重建并部署，
+构建产物不入库。本地预览：
+
+```bash
+cd web
+npm install
+npm run dev
+```
 
 站点默认**不包含**任何数据集页面：样本库需要 `datasets/`（未入库）且需要显式
 设置 `MINERU_SITE_PUBLISH_SAMPLES=1` 才会生成，流水线两者都不满足，并在部署前
