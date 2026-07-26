@@ -1,5 +1,7 @@
 # MinerU 性能评测工具包
 
+### 结果网站 → <https://1120040377.github.io/mineru-test/>
+
 MinerU 的基线测试、容量测试与参数调优工具包，附一轮完整的实测结果。
 
 **本轮实测只覆盖单卡 RTX 3090**（AutoDL 容器，CPU 配额 20 核、内存 90 GiB），
@@ -14,8 +16,6 @@ MinerU 的基线测试、容量测试与参数调优工具包，附一轮完整�
 服务器实际部署过程见
 [docs/server-deployment-log.md](docs/server-deployment-log.md)，可复用步骤见
 [docs/server-deployment-guide.md](docs/server-deployment-guide.md)。
-
-**结果网站：<https://1120040377.github.io/mineru-test/>**
 
 最终结论见 [reports/final-report.md](reports/final-report.md)，每条结论到原始
 文件的反查见 [reports/conclusion-index.csv](reports/conclusion-index.csv)。
