@@ -1,0 +1,19 @@
+{
+  "created_utc": "2026-07-25T07:37:33.218165+00:00",
+  "manifest": "/root/autodl-tmp/mineru-bench/mineru-bench-slim/manifests/server-matched-native-30.csv",
+  "manifest_sha256": "c882eeb300764229d2b3a59e8b3a93f7d0f66e3cfae57df7526c514152cfab98",
+  "api_url": "http://127.0.0.1:8000",
+  "backend": "hybrid-engine",
+  "effort": "medium",
+  "concurrency": 1,
+  "repeats": 1,
+  "warmup": 1,
+  "timeout_s": 1200.0,
+  "shuffle_seed": 20260724,
+  "document_count": 30,
+  "pages_per_repeat": 30,
+  "benchmark_start_epoch": 1784965061.009897,
+  "benchmark_end_epoch": 1784965383.3092926,
+  "benchmark_wall_s": 322.2993972450495,
+  "completed_utc": "2026-07-25T07:43:03.309302+00:00"
+}

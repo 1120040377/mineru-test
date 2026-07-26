@@ -1,0 +1,7 @@
+id,path,category,pages
+text-native-001,/data/mineru-bench/pdfs/text-native-001.pdf,text-native,24
+scan-zh-001,/data/mineru-bench/pdfs/scan-zh-001.pdf,scan-zh,18
+paper-multicol-001,/data/mineru-bench/pdfs/paper-multicol-001.pdf,multicol,12
+table-finance-001,/data/mineru-bench/pdfs/table-finance-001.pdf,table,86
+formula-001,/data/mineru-bench/pdfs/formula-001.pdf,formula,20
+longdoc-001,/data/mineru-bench/pdfs/longdoc-001.pdf,long-document,260

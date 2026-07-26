@@ -1,0 +1,405 @@
+{
+    "text_block": {
+        "all": {
+            "Edit_dist": {
+                "ALL_page_avg": 0.07425282239066473,
+                "edit_whole": 0.06380779091886526,
+                "edit_sample_avg": 0.08178407906564805
+            }
+        },
+        "group": {
+            "sample_count": {}
+        },
+        "page": {
+            "Edit_dist": {
+                "ALL": 0.07425282239066473,
+                "colorful_backgroud": 0.004646086208933817,
+                "data_source: PPT2PDF": 0.165362660286628,
+                "data_source: academic_literature": 0.04796717760267179,
+                "data_source: book": 0.06828782125503341,
+                "data_source: colorful_textbook": 0.1670339571287224,
+                "data_source: exam_paper": 0.13351069548296715,
+                "data_source: historical_document": 0.2909572943470862,
+                "data_source: magazine": 0.011113991039067912,
+                "data_source: note": 0.1906779661016949,
+                "data_source: research_report": 0.027449863748658054,
+                "fuzzy_content": 0.14112769485903814,
+                "geometric_deformation": 0.10694041557093503,
+                "handwriting": 0.32042480154473285,
+                "language: en_ch_mixed": 0.09314149100331767,
+                "language: english": 0.06253547777521357,
+                "language: other": 0.001282051282051282,
+                "language: simplified_chinese": 0.07718123559894054,
+                "language: traditional_chinese": 0.13742726234917138,
+                "layout: 1andmore_column": 0.1791753517457009,
+                "layout: double_column": 0.019881001260925027,
+                "layout: other_layout": 0.09510990146245284,
+                "layout: single_column": 0.07069165324961721,
+                "layout: three_column": 0.0,
+                "subset: equation_hard": 0.09081227594919593,
+                "subset: layout_hard": 0.0866659396357378,
+                "subset: table_hard": 0.032623389841820116,
+                "text_L-shaped_wrap": 0.05387805987587885,
+                "text_O-shaped_wrap": 0.27692307692307694,
+                "text_embedded_in_image": 0.025477707006369428,
+                "transparent_pages": 0.14616554294884707,
+                "with_watermark": 0.05562557175626892
+            }
+        }
+    },
+    "display_formula": {
+        "all": {
+            "Edit_dist": {
+                "ALL_page_avg": 0.14114889123488944,
+                "edit_whole": 0.14928388558528347,
+                "edit_sample_avg": 0.11741392374954346
+            }
+        },
+        "group": {
+            "sample_count": {}
+        },
+        "page": {
+            "Edit_dist": {
+                "ALL": 0.14114889123488944,
+                "colorful_backgroud": 0.07516339869281045,
+                "data_source: PPT2PDF": 0.22474697184145817,
+                "data_source: academic_literature": 0.12750202896101134,
+                "data_source: book": 0.14439490094550772,
+                "data_source: colorful_textbook": 0.16102177274025345,
+                "data_source: exam_paper": 0.1724137931034483,
+                "data_source: note": 0.1780821917808219,
+                "fuzzy_content": 0.1349862258953168,
+                "geometric_deformation": 0.08156796372058091,
+                "handwriting": 0.1752479924421351,
+                "language: en_ch_mixed": 0.2802197802197802,
+                "language: english": 0.15074000194227458,
+                "language: simplified_chinese": 0.11253541816693025,
+                "layout: 1andmore_column": 0.1875896700143472,
+                "layout: double_column": 0.0967741935483871,
+                "layout: other_layout": 0.12532572295052907,
+                "layout: single_column": 0.14338663965910622,
+                "subset: equation_hard": 0.14552318388587818,
+                "subset: layout_hard": 0.13224405671410494,
+                "subset: table_hard": 0.0,
+                "text_L-shaped_wrap": 0.051850703060380476,
+                "text_O-shaped_wrap": 0.2,
+                "with_watermark": 0.03684519839543763
+            }
+        }
+    },
+    "table": {
+        "all": {
+            "TEDS": {
+                "all": 0.8079429091792331
+            },
+            "TEDS_structure_only": {
+                "all": 0.835105869293336
+            },
+            "Edit_dist": {
+                "ALL_page_avg": 0.10599159618305358,
+                "edit_whole": 0.1427043205120607,
+                "edit_sample_avg": 0.10292401703128126
+            }
+        },
+        "group": {
+            "sample_count": {}
+        },
+        "page": {
+            "Edit_dist": {
+                "ALL": 0.10599159618305357,
+                "data_source: PPT2PDF": 0.006013964925303888,
+                "data_source: academic_literature": 0.10770415401468085,
+                "data_source: book": 0.09534407575628549,
+                "data_source: colorful_textbook": 0.06785714285714285,
+                "data_source: exam_paper": 0.058823529411764705,
+                "data_source: magazine": 0.012102630304986284,
+                "data_source: research_report": 0.1146215420296912,
+                "geometric_deformation": 0.06994404476418865,
+                "language: en_ch_mixed": 0.05780219734543159,
+                "language: english": 0.10320183281088878,
+                "language: simplified_chinese": 0.11340604904382279,
+                "language: traditional_chinese": 0.0987523665067844,
+                "layout: double_column": 0.11272253486766552,
+                "layout: other_layout": 0.11292988516323037,
+                "layout: single_column": 0.10430941807717113,
+                "subset: equation_hard": 0.14193890257796146,
+                "subset: layout_hard": 0.11685988021595926,
+                "subset: table_hard": 0.10435406128559932,
+                "with_watermark": 0.025867428785027232
+            },
+            "TEDS": {
+                "ALL": 0.7981663030330031,
+                "data_source: PPT2PDF": 0.9945645082098284,
+                "data_source: academic_literature": 0.9006017581315683,
+                "data_source: book": 0.4727365921115921,
+                "data_source: colorful_textbook": 0.9818571428571429,
+                "data_source: exam_paper": 0.0,
+                "data_source: magazine": 0.9847199984186286,
+                "data_source: research_report": 0.797093737144424,
+                "geometric_deformation": 0.9916193618184338,
+                "language: en_ch_mixed": 0.6125839005616963,
+                "language: english": 0.8507864774925842,
+                "language: simplified_chinese": 0.8045211891442611,
+                "language: traditional_chinese": 0.6405734499156125,
+                "layout: double_column": 0.8898906185909903,
+                "layout: other_layout": 0.8460182456632294,
+                "layout: single_column": 0.7839308069879617,
+                "subset: equation_hard": 0.476984126984127,
+                "subset: layout_hard": 0.3347420250514513,
+                "subset: table_hard": 0.843009174950015,
+                "with_watermark": 0.9792365545750892
+            },
+            "TEDS_structure_only": {
+                "ALL": 0.8286179353694096,
+                "data_source: PPT2PDF": 1.0,
+                "data_source: academic_literature": 0.9428994688633128,
+                "data_source: book": 0.5,
+                "data_source: colorful_textbook": 1.0,
+                "data_source: exam_paper": 0.0,
+                "data_source: magazine": 1.0,
+                "data_source: research_report": 0.8213537215462282,
+                "geometric_deformation": 1.0,
+                "language: en_ch_mixed": 0.632183908045977,
+                "language: english": 0.8851421667826668,
+                "language: simplified_chinese": 0.832980048271734,
+                "language: traditional_chinese": 0.677602421546476,
+                "layout: double_column": 0.9587522824102253,
+                "layout: other_layout": 0.9010784720743737,
+                "layout: single_column": 0.8075709548754155,
+                "subset: equation_hard": 0.5,
+                "subset: layout_hard": 0.367827868852459,
+                "subset: table_hard": 0.8733968673578059,
+                "with_watermark": 1.0
+            }
+        },
+        "metric_debug": {
+            "TEDS": {
+                "stage": "TEDS",
+                "workers": 6,
+                "timeout_sec": 120.0,
+                "sample_count": 148,
+                "timeout_case_count": 0,
+                "timeout_cases": [],
+                "error_case_count": 14,
+                "error_cases": [
+                    {
+                        "case_name": "page-0b20ed47-7c6c-4578-bbdf-057a89a083ec.png[gt=[0], pred=[0]]",
+                        "img_id": "page-0b20ed47-7c6c-4578-bbdf-057a89a083ec.png",
+                        "gt_idx": [
+                            0
+                        ],
+                        "pred_idx": [
+                            0
+                        ],
+                        "reason": "AssertionError: can only join a started process"
+                    },
+                    {
+                        "case_name": "page-0b20ed47-7c6c-4578-bbdf-057a89a083ec.png[gt=[1], pred=[1]]",
+                        "img_id": "page-0b20ed47-7c6c-4578-bbdf-057a89a083ec.png",
+                        "gt_idx": [
+                            1
+                        ],
+                        "pred_idx": [
+                            1
+                        ],
+                        "reason": "AssertionError: can only join a started process"
+                    },
+                    {
+                        "case_name": "page-2abc2a95-d39a-48db-9b6d-f40410412694.png[gt=[0], pred=[0]]",
+                        "img_id": "page-2abc2a95-d39a-48db-9b6d-f40410412694.png",
+                        "gt_idx": [
+                            0
+                        ],
+                        "pred_idx": [
+                            0
+                        ],
+                        "reason": "AssertionError: can only join a started process"
+                    },
+                    {
+                        "case_name": "page-4319d401-c9e8-4326-9869-7572cf2e0e96.png[gt=[0], pred=[0]]",
+                        "img_id": "page-4319d401-c9e8-4326-9869-7572cf2e0e96.png",
+                        "gt_idx": [
+                            0
+                        ],
+                        "pred_idx": [
+                            0
+                        ],
+                        "reason": "AssertionError: can only join a started process"
+                    },
+                    {
+                        "case_name": "page-52e82aa9-7bd7-4683-8adc-520cae0291e0.png[gt=[0], pred=[0]]",
+                        "img_id": "page-52e82aa9-7bd7-4683-8adc-520cae0291e0.png",
+                        "gt_idx": [
+                            0
+                        ],
+                        "pred_idx": [
+                            0
+                        ],
+                        "reason": "AssertionError: can only join a started process"
+                    },
+                    {
+                        "case_name": "page-572316a1-cdf8-4c50-81d4-2e6dc13dcdce.png[gt=[0], pred=[0]]",
+                        "img_id": "page-572316a1-cdf8-4c50-81d4-2e6dc13dcdce.png",
+                        "gt_idx": [
+                            0
+                        ],
+                        "pred_idx": [
+                            0
+                        ],
+                        "reason": "AssertionError: can only join a started process"
+                    },
+                    {
+                        "case_name": "page-573c437e-c309-4483-a038-ef2f440b104a.png[gt=[0], pred=[0]]",
+                        "img_id": "page-573c437e-c309-4483-a038-ef2f440b104a.png",
+                        "gt_idx": [
+                            0
+                        ],
+                        "pred_idx": [
+                            0
+                        ],
+                        "reason": "AssertionError: can only join a started process"
+                    },
+                    {
+                        "case_name": "page-94600a77-35db-4549-b505-3dadc092b3f4.png[gt=[0], pred=[0]]",
+                        "img_id": "page-94600a77-35db-4549-b505-3dadc092b3f4.png",
+                        "gt_idx": [
+                            0
+                        ],
+                        "pred_idx": [
+                            0
+                        ],
+                        "reason": "AssertionError: can only join a started process"
+                    },
+                    {
+                        "case_name": "page-ab441454-71f1-4900-87c1-d71d5602261e.png[gt=[0], pred=[0]]",
+                        "img_id": "page-ab441454-71f1-4900-87c1-d71d5602261e.png",
+                        "gt_idx": [
+                            0
+                        ],
+                        "pred_idx": [
+                            0
+                        ],
+                        "reason": "AssertionError: can only join a started process"
+                    },
+                    {
+                        "case_name": "page-ab441454-71f1-4900-87c1-d71d5602261e.png[gt=[1], pred=[1]]",
+                        "img_id": "page-ab441454-71f1-4900-87c1-d71d5602261e.png",
+                        "gt_idx": [
+                            1
+                        ],
+                        "pred_idx": [
+                            1
+                        ],
+                        "reason": "AssertionError: can only join a started process"
+                    },
+                    {
+                        "case_name": "page-b527edec-3363-4d38-a390-2f3a307f2392.png[gt=[0], pred=[0]]",
+                        "img_id": "page-b527edec-3363-4d38-a390-2f3a307f2392.png",
+                        "gt_idx": [
+                            0
+                        ],
+                        "pred_idx": [
+                            0
+                        ],
+                        "reason": "AssertionError: can only join a started process"
+                    },
+                    {
+                        "case_name": "page-c8a4555b-2c14-40c2-b67f-097dbc77a6b7.png[gt=[0], pred=[0]]",
+                        "img_id": "page-c8a4555b-2c14-40c2-b67f-097dbc77a6b7.png",
+                        "gt_idx": [
+                            0
+                        ],
+                        "pred_idx": [
+                            0
+                        ],
+                        "reason": "AssertionError: can only join a started process"
+                    },
+                    {
+                        "case_name": "page-eb7308e0-1395-4444-b6a5-9d33cc3a03b2.png[gt=[0], pred=[0]]",
+                        "img_id": "page-eb7308e0-1395-4444-b6a5-9d33cc3a03b2.png",
+                        "gt_idx": [
+                            0
+                        ],
+                        "pred_idx": [
+                            0
+                        ],
+                        "reason": "AssertionError: can only join a started process"
+                    },
+                    {
+                        "case_name": "page-f6b6cfb8-3bb5-4393-b3fb-70efef72aca5.png[gt=[0], pred=[0]]",
+                        "img_id": "page-f6b6cfb8-3bb5-4393-b3fb-70efef72aca5.png",
+                        "gt_idx": [
+                            0
+                        ],
+                        "pred_idx": [
+                            0
+                        ],
+                        "reason": "AssertionError: can only join a started process"
+                    }
+                ]
+            }
+        }
+    },
+    "reading_order": {
+        "all": {
+            "Edit_dist": {
+                "ALL_page_avg": 0.20444383539376362,
+                "edit_whole": 0.12833617262918795,
+                "edit_sample_avg": 0.20444383539376362
+            }
+        },
+        "group": {
+            "sample_count": {}
+        },
+        "page": {
+            "Edit_dist": {
+                "ALL": 0.20444383539376362,
+                "colorful_backgroud": 0.10980392156862744,
+                "data_source: PPT2PDF": 0.2543340380549683,
+                "data_source: academic_literature": 0.24433892826749967,
+                "data_source: book": 0.09560101273096479,
+                "data_source: colorful_textbook": 0.20045562149253782,
+                "data_source: exam_paper": 0.23550499104633804,
+                "data_source: historical_document": 0.45884438142502654,
+                "data_source: magazine": 0.12352941176470589,
+                "data_source: note": 0.15625,
+                "data_source: research_report": 0.3303660609542962,
+                "fuzzy_content": 0.21428571428571427,
+                "geometric_deformation": 0.21751861398628294,
+                "handwriting": 0.35625,
+                "language: en_ch_mixed": 0.3961564295124473,
+                "language: english": 0.16711292816006776,
+                "language: other": 0.11764705882352941,
+                "language: simplified_chinese": 0.20043925994386,
+                "language: traditional_chinese": 0.30772048464356155,
+                "layout: 1andmore_column": 0.15384615384615385,
+                "layout: double_column": 0.13381811171284855,
+                "layout: other_layout": 0.21577570268162774,
+                "layout: single_column": 0.20695010990560245,
+                "layout: three_column": 0.0,
+                "subset: equation_hard": 0.042885201839070304,
+                "subset: layout_hard": 0.166223430937838,
+                "subset: table_hard": 0.41393291952165884,
+                "text_L-shaped_wrap": 0.0,
+                "text_O-shaped_wrap": 0.6666666666666666,
+                "text_embedded_in_image": 0.43939393939393934,
+                "transparent_pages": 0.07837528604118993,
+                "with_watermark": 0.15483582646253027
+            }
+        }
+    },
+    "match_debug": {
+        "workers": 6,
+        "page_count": 296,
+        "quick_match_truncated_timeout_sec": 300,
+        "match_timeout_sec": 420,
+        "text_match_fallback_pages": {
+            "quick_match_timeout": [],
+            "page_timeout": []
+        },
+        "text_match_fallback_counts": {
+            "quick_match_timeout": 0,
+            "page_timeout": 0
+        }
+    }
+}

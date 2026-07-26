@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+
+export MINERU_BENCH_ROOT=/root/autodl-tmp/mineru-bench
+export MINERU_WORKSPACE="${MINERU_BENCH_ROOT}/mineru-bench-slim"
+export VIRTUAL_ENV="${MINERU_BENCH_ROOT}/venv"
+export UV_CACHE_DIR="${MINERU_BENCH_ROOT}/cache/uv"
+export UV_PYTHON_INSTALL_DIR="${MINERU_BENCH_ROOT}/python"
+export UV_TOOL_DIR="${MINERU_BENCH_ROOT}/tools"
+export HF_HOME="${MINERU_BENCH_ROOT}/cache/huggingface"
+export HUGGINGFACE_HUB_CACHE="${HF_HOME}/hub"
+export MODELSCOPE_CACHE="${MINERU_BENCH_ROOT}/cache/modelscope"
+export TORCH_HOME="${MINERU_BENCH_ROOT}/cache/torch"
+export XDG_CACHE_HOME="${MINERU_BENCH_ROOT}/cache/xdg"
+export XDG_CONFIG_HOME="${MINERU_BENCH_ROOT}/config"
+export XDG_DATA_HOME="${MINERU_BENCH_ROOT}/share"
+export TMPDIR="${MINERU_BENCH_ROOT}/tmp"
+export MINERU_MODEL_SOURCE=local
+export PYTHONUNBUFFERED=1
+export PATH="${VIRTUAL_ENV}/bin:${MINERU_BENCH_ROOT}/bin:${PATH}"

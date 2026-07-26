@@ -1,0 +1,158 @@
+{
+  "created_utc": "2026-07-25T08:36:27.012812+00:00",
+  "seed": 20260724,
+  "source_manifests": {
+    "public-quality-hard.csv": "e72dcc1e2829dd31831610807ad4853b60258b7b9078c26be1f91eb0514b5bfc",
+    "public-matched-native.csv": "0a3e6b489ebb4e11e884d445aac146497e0a1c4bdec45f66740da5b95da2636d",
+    "public-matched-raster.csv": "b22b55f5eed9efdca81af06a015a42232b36b8e442074c6826e79857593d7777",
+    "public-matched-native-long.csv": "f5ddeb8cd9bbf1df697d02de2ece677932fff195843cd18faec557416dc55cbe",
+    "public-matched-raster-long.csv": "67d35e33b1d3abdf1186a56ab71fe7d2b2f64873326a5704cc9f987ea7651c30"
+  },
+  "outputs": {
+    "server-smoke-3.csv": {
+      "rows": 3,
+      "sha256": "5b01d31143ecb62a4d939f1ae74e3c0e00b2824fc3c27bd54d93e4a8cfa4b69e",
+      "sample_ids": [
+        "odb-0a8e4438f99a88d8",
+        "odb-05d1ba5fb9214d56",
+        "odb-4f9fc0ba50220d4f"
+      ]
+    },
+    "server-perf-30.csv": {
+      "rows": 30,
+      "sha256": "a98ff5677d2632da998aeefa8879be1dd74fe58962790f2c42cf836a90e4a622",
+      "sample_ids": [
+        "odb-0a8e4438f99a88d8",
+        "odb-38dc7b2e601432f8",
+        "odb-3ce16ca8db0ba866",
+        "odb-7e892f9af1fe6dd0",
+        "odb-95c0b06a26f0440a",
+        "odb-a15704884ae8682d",
+        "odb-a522a0189ddee39d",
+        "odb-c5a77afcd6cf3759",
+        "odb-e7fbd524527e8fe6",
+        "odb-f92929eff8b4100d",
+        "odb-05d1ba5fb9214d56",
+        "odb-48c4ac341a232416",
+        "odb-52b25c8c090e3822",
+        "odb-7bdd5a919112374d",
+        "odb-8633ce595ec5c7dc",
+        "odb-88c9232e15663f5b",
+        "odb-d04dbbfa9700ce06",
+        "odb-e4150edc33ba3afa",
+        "odb-ee99e8d27dea723a",
+        "odb-f4edbe597baca1c6",
+        "odb-4f9fc0ba50220d4f",
+        "odb-51d2f571136565bb",
+        "odb-6187a4df24d31e5e",
+        "odb-7ad6b70586c552d1",
+        "odb-8355d6c31dbc604f",
+        "odb-93e538627ae8579b",
+        "odb-9dd7691d04bdace0",
+        "odb-bf1ea2de0c817e5f",
+        "odb-e05a9aec8175e45e",
+        "odb-e25d46d09c06f7c9"
+      ]
+    },
+    "server-matched-native-30.csv": {
+      "rows": 30,
+      "sha256": "c882eeb300764229d2b3a59e8b3a93f7d0f66e3cfae57df7526c514152cfab98",
+      "sample_ids": [
+        "pb-02d937a5556fb6ad",
+        "pb-03d2120525e6e8a7",
+        "pb-1079e61a29a6ea86",
+        "pb-122bf7e68d565c98",
+        "pb-1e0245a6253e6a53",
+        "pb-1fd460403d1c73e1",
+        "pb-23d02123e2a185ac",
+        "pb-2669731236a4610f",
+        "pb-2abe3ae6dfb1ba12",
+        "pb-2bfe44c19a2c278c",
+        "pb-46db6d6ff04beb16",
+        "pb-4740b12eeeb140c6",
+        "pb-5d80ea1050034be5",
+        "pb-721f443b1d4e0319",
+        "pb-753ee96c3fe4b64c",
+        "pb-807d60b9c8d26f4b",
+        "pb-9ffe6400cc88f82e",
+        "pb-a0886ce3231af16f",
+        "pb-ab148fd567eaa618",
+        "pb-b11f97d1bb800fef",
+        "pb-b9b52c0839038cbf",
+        "pb-c096ff3a6bb089f8",
+        "pb-c69d67384ec82486",
+        "pb-dc999fc455560530",
+        "pb-de24a9c6e284c92d",
+        "pb-e318911b22a4a804",
+        "pb-ed624d4ef2992dfe",
+        "pb-f383accd41e80a17",
+        "pb-f7a42d6b41f27e45",
+        "pb-fd36b5c11955a811"
+      ]
+    },
+    "server-matched-raster-30.csv": {
+      "rows": 30,
+      "sha256": "5ebe41e9f913cffd4255238a3077765796be222faec704b319809815fbb2cd52",
+      "sample_ids": [
+        "pb-02d937a5556fb6ad",
+        "pb-03d2120525e6e8a7",
+        "pb-1079e61a29a6ea86",
+        "pb-122bf7e68d565c98",
+        "pb-1e0245a6253e6a53",
+        "pb-1fd460403d1c73e1",
+        "pb-23d02123e2a185ac",
+        "pb-2669731236a4610f",
+        "pb-2abe3ae6dfb1ba12",
+        "pb-2bfe44c19a2c278c",
+        "pb-46db6d6ff04beb16",
+        "pb-4740b12eeeb140c6",
+        "pb-5d80ea1050034be5",
+        "pb-721f443b1d4e0319",
+        "pb-753ee96c3fe4b64c",
+        "pb-807d60b9c8d26f4b",
+        "pb-9ffe6400cc88f82e",
+        "pb-a0886ce3231af16f",
+        "pb-ab148fd567eaa618",
+        "pb-b11f97d1bb800fef",
+        "pb-b9b52c0839038cbf",
+        "pb-c096ff3a6bb089f8",
+        "pb-c69d67384ec82486",
+        "pb-dc999fc455560530",
+        "pb-de24a9c6e284c92d",
+        "pb-e318911b22a4a804",
+        "pb-ed624d4ef2992dfe",
+        "pb-f383accd41e80a17",
+        "pb-f7a42d6b41f27e45",
+        "pb-fd36b5c11955a811"
+      ]
+    },
+    "server-long-native-50.csv": {
+      "rows": 1,
+      "sha256": "6c56d6529abb4ac4b85e8bb80dba2c7feef32ae761a3f46021dbb5406b0c034c",
+      "sample_ids": [
+        "matched-long-50-native"
+      ]
+    },
+    "server-long-raster-50.csv": {
+      "rows": 1,
+      "sha256": "4d213727179dd19a7aacaef0d6ee817c71277f3d49dfce7c0a53d267a8bd45ed",
+      "sample_ids": [
+        "matched-long-50-raster"
+      ]
+    },
+    "server-long-native-200.csv": {
+      "rows": 1,
+      "sha256": "18f23e922e3aff847a7bcef4d6deca50de60b4f5e714d48961d70d0a55869e44",
+      "sample_ids": [
+        "matched-long-200-native"
+      ]
+    },
+    "server-long-raster-200.csv": {
+      "rows": 1,
+      "sha256": "5dbc00a86ef43bd518716597cf6b5135e6f73044db1d6d2dda20ad7bf5b09272",
+      "sample_ids": [
+        "matched-long-200-raster"
+      ]
+    }
+  }
+}

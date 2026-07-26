@@ -1,0 +1,77 @@
+name: Deploy site to GitHub Pages
+
+# 站点由源码在 CI 里重建后部署，不提交构建产物。
+#
+# 这条流水线同时是一道许可约束：OmniDocBench 声明其页面图片不得再分发，而样本库
+# 需要 datasets/ 才能生成，仓库里没有该目录，`MINERU_SITE_PUBLISH_SAMPLES` 也
+# 不在这里设置。两个条件任一成立，产物就不含数据集内容；部署前的检查会再确认
+# 一次，不合格直接失败。
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - name: 安装前端依赖
+        working-directory: web
+        run: npm ci
+
+      - name: 由实测结果生成站点数据
+        working-directory: web
+        run: npm run data
+        # 刻意不设置 MINERU_SITE_PUBLISH_SAMPLES：样本库属数据集内容，不进公开站点。
+
+      - name: 构建
+        working-directory: web
+        run: npm run build
+
+      - name: 确认产物不含数据集页面
+        run: |
+          if [ -d web/dist/samples ]; then
+            echo "构建产物中出现 samples 目录，该目录含 OmniDocBench 页面图片，不得公开发布"
+            exit 1
+          fi
+          if grep -q '"samples_published":true' web/public/data.js; then
+            echo "data.js 标记为已发布样本，与公开部署的许可要求冲突"
+            exit 1
+          fi
+          echo "产物不含数据集内容"
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: web/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

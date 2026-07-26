@@ -1,0 +1,6 @@
+api_label,api_max_concurrent,processing_window,render_threads,case_id,manifest,client_concurrency,repeats,warmup,timeout_s
+3090-w64-c8,8,64,3,3090-hybrid-medium-w64-c8-perf30,server-perf-30.csv,8,1,1,1200
+3090-long-w16-c1-r3,1,16,3,3090-hybrid-medium-w16-c1-long50-raster-r3,server-long-raster-50.csv,1,3,1,3600
+3090-long-w32-c1-r3,1,32,3,3090-hybrid-medium-w32-c1-long50-raster-r3,server-long-raster-50.csv,1,3,1,3600
+3090-long-w48-c1-r3,1,48,3,3090-hybrid-medium-w48-c1-long50-raster-r3,server-long-raster-50.csv,1,3,1,3600
+3090-long-w64-c1-r3,1,64,3,3090-hybrid-medium-w64-c1-long50-raster-r3,server-long-raster-50.csv,1,3,1,3600

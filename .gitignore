@@ -1,0 +1,78 @@
+# ---------------------------------------------------------------------------
+# 凭据与本地信任状态
+# ---------------------------------------------------------------------------
+/服务器信息.md
+/.server_known_hosts
+
+# ---------------------------------------------------------------------------
+# 第三方代码：OmniDocBench 是 Apache-2.0 的独立项目，不并入本仓库。
+# 按 docs 记录的 commit c3e100b386d59b4ba1497786fb99b75220947c40 自行 clone。
+# ---------------------------------------------------------------------------
+/tools/
+
+# ---------------------------------------------------------------------------
+# 数据集：OmniDocBench 声明仅供研究、不可商用且不得重新分发；
+# ParseBench 为 Apache-2.0。原始与派生文件都不进仓库，用
+# scripts/index_public_dataset.py 与 build_matched_pdf_pairs.py 按锁定 commit 重建。
+# ---------------------------------------------------------------------------
+/datasets/
+
+# 上传给服务器的测试包，由 scripts/build_server_bundle.py 重新生成
+/packages/
+
+# ---------------------------------------------------------------------------
+# 缓存与依赖
+# ---------------------------------------------------------------------------
+/.uv-cache/
+**/__pycache__/
+*.py[cod]
+node_modules/
+
+# ---------------------------------------------------------------------------
+# 测试结果：只保留报告与站点引用得到的证据，其余可由重跑再生。
+# 先全部忽略，再逐项放行。
+# ---------------------------------------------------------------------------
+/results/**
+
+!/results/
+!/results/*/
+!/results/comparisons/
+!/results/comparisons/*/
+
+# 每个用例的结论级证据
+!/results/*/summary.json
+!/results/*/run_meta.json
+!/results/*/environment.json
+!/results/*/report.md
+!/results/*/benchmark_results.csv
+!/results/*/gpu_metrics.csv
+!/results/*/system_metrics.csv
+
+# 对比分析的完整产出
+!/results/comparisons/*/*.json
+!/results/comparisons/*/*.md
+!/results/comparisons/*/*.csv
+
+# 质量评测：放行聚合分数，挡住数据集内容。
+# *_metric_result.json 等只含分数与元数据，是三条质量结论的证据；
+# *_result.json 含逐样本的 GT 与预测原文，属 OmniDocBench 标注，不得再分发；
+# predictions-<case>/ 下的 296 份 markdown 是页面抽取结果，同样不发布。
+!/results/*/quality/
+!/results/*/quality/*.json
+!/results/*/quality/*.csv
+!/results/*/quality/*.yaml
+/results/*/quality/*_result.json
+!/results/*/quality/*_metric_result.json
+/results/*/quality/predictions-*/
+
+# 明确排除：体积大或不宜再分发的部分。
+# outputs/ 与 task_logs/ 是可再生的中间产物；
+# server-evidence/ 是服务器日志归档，只留在本地。
+/results/*/outputs/
+/results/*/task_logs/
+/results/server-evidence/
+
+# ---------------------------------------------------------------------------
+# 日志
+# ---------------------------------------------------------------------------
+*.log

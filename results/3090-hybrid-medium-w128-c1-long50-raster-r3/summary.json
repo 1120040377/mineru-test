@@ -1,0 +1,102 @@
+{
+  "case_id": "3090-hybrid-medium-w128-c1-long50-raster-r3",
+  "meta": {
+    "created_utc": "2026-07-25T10:24:37.253834+00:00",
+    "manifest": "/root/autodl-tmp/mineru-bench/mineru-bench-slim/manifests/server-long-raster-50.csv",
+    "manifest_sha256": "4d213727179dd19a7aacaef0d6ee817c71277f3d49dfce7c0a53d267a8bd45ed",
+    "api_url": "http://127.0.0.1:8000",
+    "backend": "hybrid-engine",
+    "effort": "medium",
+    "concurrency": 1,
+    "repeats": 3,
+    "warmup": 1,
+    "timeout_s": 3600.0,
+    "shuffle_seed": 20260724,
+    "document_count": 1,
+    "pages_per_repeat": 50,
+    "benchmark_start_epoch": 1784975213.068336,
+    "benchmark_end_epoch": 1784975412.9162793,
+    "benchmark_wall_s": 199.84794541448355,
+    "completed_utc": "2026-07-25T10:30:12.916292+00:00"
+  },
+  "task": {
+    "tasks": 3,
+    "successful_tasks": 3,
+    "valid_output_tasks": 3,
+    "failed_tasks": 0,
+    "timed_out_tasks": 0,
+    "success_rate": 1.0,
+    "valid_output_rate": 1.0,
+    "successful_pages": 150,
+    "scheduled_pages": 150,
+    "benchmark_wall_s": 199.84794541448355,
+    "pages_per_s": 0.7505706385367176,
+    "docs_per_hour": 54.041085974643664,
+    "latency_p50_s": 66.54401201754808,
+    "latency_p95_s": 66.94874779582024,
+    "latency_p99_s": 66.98472430944443,
+    "latency_mean_s": 66.61215958744287
+  },
+  "categories": {
+    "matched-long-raster": {
+      "tasks": 3,
+      "success_rate": 1.0,
+      "successful_pages": 150,
+      "latency_p50_s": 66.54401201754808,
+      "latency_p95_s": 66.94874779582024,
+      "mean_task_pages_per_s": 0.7506276961986874
+    }
+  },
+  "gpus": {
+    "0": {
+      "name": "NVIDIA GeForce RTX 3090",
+      "samples": 200,
+      "gpu_util_mean_pct": 28.965,
+      "gpu_util_p95_pct": 89.09999999999997,
+      "memory_peak_mib": 14542.0,
+      "memory_total_mib": 24576.0,
+      "memory_peak_pct": 59.171549479166664,
+      "power_mean_w": 167.4088,
+      "power_p95_w": 280.702,
+      "temperature_peak_c": 56.0,
+      "sm_clock_mean_mhz": 1560.75,
+      "energy_kwh": 0.009267082236110828
+    }
+  },
+  "system": {
+    "samples": 200,
+    "cpu_mean_pct": 13.896936872100097,
+    "cpu_p95_pct": 58.5082493135206,
+    "cpu_peak_pct": 97.26704419475352,
+    "load1_peak": 25.37,
+    "memory_peak_mib": 28777.44921875,
+    "memory_peak_pct": 31.225530836317276,
+    "swap_peak_mib": 0.0,
+    "disk_read_bytes": 0.0,
+    "disk_write_bytes": 604467200.0,
+    "disk_read_mib_s": 0.0,
+    "disk_write_mib_s": 2.884517239116044
+  },
+  "normalized": {
+    "observed_gpu_count": 1,
+    "pages_per_s_per_gpu": 0.7505706385367176,
+    "pages_per_gpu_hour": 2702.0542987321833
+  },
+  "energy": {
+    "gpu_total_kwh": 0.009267082236110828,
+    "pages_per_kwh": 16186.3244738995
+  },
+  "cost": {
+    "hourly_cost": 1.48,
+    "run_cost": 0.08215971089262102,
+    "pages_per_cost": 1825.712364008232,
+    "cost_per_1000_pages": 0.5477314059508068
+  },
+  "provenance": {
+    "manifest": "/root/autodl-tmp/mineru-bench/mineru-bench-slim/manifests/server-long-raster-50.csv",
+    "manifest_sha256": "4d213727179dd19a7aacaef0d6ee817c71277f3d49dfce7c0a53d267a8bd45ed",
+    "dataset_commits": "2805a1d940f95a203e0ae4b88be9934f7765b3fc",
+    "unique_sample_ids": 1,
+    "unique_source_sha256": 1
+  }
+}

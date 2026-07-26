@@ -1,0 +1,19 @@
+{
+  "created_utc": "2026-07-25T10:56:19.003162+00:00",
+  "manifest": "/root/autodl-tmp/mineru-bench/mineru-bench-slim/manifests/public-quality-hard.csv",
+  "manifest_sha256": "e72dcc1e2829dd31831610807ad4853b60258b7b9078c26be1f91eb0514b5bfc",
+  "api_url": "http://127.0.0.1:8000",
+  "backend": "hybrid-engine",
+  "effort": "medium",
+  "concurrency": 3,
+  "repeats": 1,
+  "warmup": 1,
+  "timeout_s": 1800.0,
+  "shuffle_seed": 20260724,
+  "document_count": 296,
+  "pages_per_repeat": 296,
+  "benchmark_start_epoch": 1784977003.811861,
+  "benchmark_end_epoch": 1784979173.8138783,
+  "benchmark_wall_s": 2170.002017363906,
+  "completed_utc": "2026-07-25T11:32:53.813880+00:00"
+}

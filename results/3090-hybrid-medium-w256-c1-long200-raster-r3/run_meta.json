@@ -1,0 +1,19 @@
+{
+  "created_utc": "2026-07-25T12:40:01.921659+00:00",
+  "manifest": "/root/autodl-tmp/mineru-bench/mineru-bench-slim/manifests/server-long-raster-200.csv",
+  "manifest_sha256": "5dbc00a86ef43bd518716597cf6b5135e6f73044db1d6d2dda20ad7bf5b09272",
+  "api_url": "http://127.0.0.1:8000",
+  "backend": "hybrid-engine",
+  "effort": "medium",
+  "concurrency": 1,
+  "repeats": 3,
+  "warmup": 1,
+  "timeout_s": 3600.0,
+  "shuffle_seed": 20260724,
+  "document_count": 1,
+  "pages_per_repeat": 200,
+  "benchmark_start_epoch": 1784983681.1204987,
+  "benchmark_end_epoch": 1784984681.2306588,
+  "benchmark_wall_s": 1000.1101619005203,
+  "completed_utc": "2026-07-25T13:04:41.230669+00:00"
+}

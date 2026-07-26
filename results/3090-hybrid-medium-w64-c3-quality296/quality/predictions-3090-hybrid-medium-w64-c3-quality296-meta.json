@@ -1,0 +1,9 @@
+{
+  "run_dir": "/root/autodl-tmp/mineru-bench/mineru-bench-slim/results/3090-hybrid-medium-w64-c3-quality296",
+  "manifest": "/root/autodl-tmp/mineru-bench/mineru-bench-slim/manifests/public-quality-hard.csv",
+  "manifest_samples": 296,
+  "exported_predictions": 296,
+  "missing": [],
+  "repeat": 1,
+  "index_file": "/root/autodl-tmp/mineru-bench/mineru-bench-slim/results/3090-hybrid-medium-w64-c3-quality296/quality/predictions-3090-hybrid-medium-w64-c3-quality296-index.csv"
+}

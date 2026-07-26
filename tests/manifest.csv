@@ -1,0 +1,3 @@
+id,path,category,pages
+sample-a,fixtures/sample-a.txt,text-native,2
+sample-b,fixtures/sample-b.txt,table,3

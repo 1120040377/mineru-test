@@ -1,0 +1,13 @@
+subset,source,target_count,target_pages,input_format,selection,primary_purpose,quality_scored
+quality-full,OmniDocBench aa1ee96d106d,1651,1651,image,official full set,final parsing quality,yes
+quality-hard,OmniDocBench aa1ee96d106d,296,296,image,equation_hard plus layout_hard plus table_hard,complex layout quality regression,yes
+perf-small-files,OmniDocBench aa1ee96d106d,1651,1651,image,official full set,router and small-file throughput,no
+perf-mixed-300,OmniDocBench aa1ee96d106d,300,300,image,stratified fixed seed 20260724,fast tuning regression,optional
+perf-long-50,derived from pinned images,4,200,synthetic multi-page PDF,50 fixed image pages per PDF,medium long-document performance,no
+perf-long-200,derived from pinned images,2,400,synthetic multi-page PDF,200 fixed image pages per PDF,window and memory stress,no
+perf-long-500,derived from pinned images,1,500,synthetic multi-page PDF,500 fixed image pages per PDF,limit and soak stability,no
+native-text-full,ParseBench 2805a1d940f9,341,341,native PDF,verified text layer and non-OCR tags,native PDF coverage,optional
+matched-native-300,ParseBench 2805a1d940f9,300,300,native PDF,fixed balanced selection seed 20260724,native-path throughput,no
+matched-raster-300,derived from matched native PDFs,300,300,raster-only PDF,same pages rasterized losslessly at 200 DPI,OCR-path throughput,no
+matched-long-50,paired derived PDFs,2,100,native and raster PDF,same 50-page sequence,path and memory comparison,no
+matched-long-200,paired derived PDFs,2,400,native and raster PDF,same 200-page sequence,path and window comparison,no

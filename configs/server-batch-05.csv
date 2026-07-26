@@ -1,0 +1,5 @@
+api_label,api_max_concurrent,processing_window,render_threads,case_id,manifest,client_concurrency,repeats,warmup,timeout_s,hybrid_batch_ratio,intra_op_threads,inter_op_threads,transport
+3090-w64-c2-api,2,64,3,3090-hybrid-medium-w64-c2-perf30-api,server-perf-30.csv,2,1,1,1200,auto,auto,auto,api
+3090-w64-c4-api,4,64,3,3090-hybrid-medium-w64-c4-perf30-api,server-perf-30.csv,4,1,1,1200,auto,auto,auto,api
+3090-w64-c6-api,6,64,3,3090-hybrid-medium-w64-c6-perf30-api,server-perf-30.csv,6,1,1,1200,auto,auto,auto,api
+3090-w64-c12-api,12,64,3,3090-hybrid-medium-w64-c12-perf30-api,server-perf-30.csv,12,1,1,1200,auto,auto,auto,api

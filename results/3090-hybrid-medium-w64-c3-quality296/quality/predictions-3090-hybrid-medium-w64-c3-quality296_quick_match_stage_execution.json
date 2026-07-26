@@ -1,0 +1,188 @@
+{
+    "page_match": {
+        "workers": 6,
+        "page_count": 296,
+        "quick_match_truncated_timeout_sec": 300,
+        "match_timeout_sec": 420,
+        "fallbacks": {
+            "quick_match_timeout": {
+                "count": 0,
+                "cases": []
+            },
+            "page_timeout": {
+                "count": 0,
+                "cases": []
+            }
+        }
+    },
+    "metrics": {
+        "table": {
+            "TEDS": {
+                "workers": 6,
+                "timeout_sec": 120.0,
+                "sample_count": 148,
+                "timeout_case_count": 0,
+                "timeout_cases": [],
+                "error_case_count": 14,
+                "error_cases": [
+                    {
+                        "case_name": "page-0b20ed47-7c6c-4578-bbdf-057a89a083ec.png[gt=[0], pred=[0]]",
+                        "img_id": "page-0b20ed47-7c6c-4578-bbdf-057a89a083ec.png",
+                        "gt_idx": [
+                            0
+                        ],
+                        "pred_idx": [
+                            0
+                        ],
+                        "reason": "AssertionError: can only join a started process"
+                    },
+                    {
+                        "case_name": "page-0b20ed47-7c6c-4578-bbdf-057a89a083ec.png[gt=[1], pred=[1]]",
+                        "img_id": "page-0b20ed47-7c6c-4578-bbdf-057a89a083ec.png",
+                        "gt_idx": [
+                            1
+                        ],
+                        "pred_idx": [
+                            1
+                        ],
+                        "reason": "AssertionError: can only join a started process"
+                    },
+                    {
+                        "case_name": "page-2abc2a95-d39a-48db-9b6d-f40410412694.png[gt=[0], pred=[0]]",
+                        "img_id": "page-2abc2a95-d39a-48db-9b6d-f40410412694.png",
+                        "gt_idx": [
+                            0
+                        ],
+                        "pred_idx": [
+                            0
+                        ],
+                        "reason": "AssertionError: can only join a started process"
+                    },
+                    {
+                        "case_name": "page-4319d401-c9e8-4326-9869-7572cf2e0e96.png[gt=[0], pred=[0]]",
+                        "img_id": "page-4319d401-c9e8-4326-9869-7572cf2e0e96.png",
+                        "gt_idx": [
+                            0
+                        ],
+                        "pred_idx": [
+                            0
+                        ],
+                        "reason": "AssertionError: can only join a started process"
+                    },
+                    {
+                        "case_name": "page-52e82aa9-7bd7-4683-8adc-520cae0291e0.png[gt=[0], pred=[0]]",
+                        "img_id": "page-52e82aa9-7bd7-4683-8adc-520cae0291e0.png",
+                        "gt_idx": [
+                            0
+                        ],
+                        "pred_idx": [
+                            0
+                        ],
+                        "reason": "AssertionError: can only join a started process"
+                    },
+                    {
+                        "case_name": "page-572316a1-cdf8-4c50-81d4-2e6dc13dcdce.png[gt=[0], pred=[0]]",
+                        "img_id": "page-572316a1-cdf8-4c50-81d4-2e6dc13dcdce.png",
+                        "gt_idx": [
+                            0
+                        ],
+                        "pred_idx": [
+                            0
+                        ],
+                        "reason": "AssertionError: can only join a started process"
+                    },
+                    {
+                        "case_name": "page-573c437e-c309-4483-a038-ef2f440b104a.png[gt=[0], pred=[0]]",
+                        "img_id": "page-573c437e-c309-4483-a038-ef2f440b104a.png",
+                        "gt_idx": [
+                            0
+                        ],
+                        "pred_idx": [
+                            0
+                        ],
+                        "reason": "AssertionError: can only join a started process"
+                    },
+                    {
+                        "case_name": "page-94600a77-35db-4549-b505-3dadc092b3f4.png[gt=[0], pred=[0]]",
+                        "img_id": "page-94600a77-35db-4549-b505-3dadc092b3f4.png",
+                        "gt_idx": [
+                            0
+                        ],
+                        "pred_idx": [
+                            0
+                        ],
+                        "reason": "AssertionError: can only join a started process"
+                    },
+                    {
+                        "case_name": "page-ab441454-71f1-4900-87c1-d71d5602261e.png[gt=[0], pred=[0]]",
+                        "img_id": "page-ab441454-71f1-4900-87c1-d71d5602261e.png",
+                        "gt_idx": [
+                            0
+                        ],
+                        "pred_idx": [
+                            0
+                        ],
+                        "reason": "AssertionError: can only join a started process"
+                    },
+                    {
+                        "case_name": "page-ab441454-71f1-4900-87c1-d71d5602261e.png[gt=[1], pred=[1]]",
+                        "img_id": "page-ab441454-71f1-4900-87c1-d71d5602261e.png",
+                        "gt_idx": [
+                            1
+                        ],
+                        "pred_idx": [
+                            1
+                        ],
+                        "reason": "AssertionError: can only join a started process"
+                    },
+                    {
+                        "case_name": "page-b527edec-3363-4d38-a390-2f3a307f2392.png[gt=[0], pred=[0]]",
+                        "img_id": "page-b527edec-3363-4d38-a390-2f3a307f2392.png",
+                        "gt_idx": [
+                            0
+                        ],
+                        "pred_idx": [
+                            0
+                        ],
+                        "reason": "AssertionError: can only join a started process"
+                    },
+                    {
+                        "case_name": "page-c8a4555b-2c14-40c2-b67f-097dbc77a6b7.png[gt=[0], pred=[0]]",
+                        "img_id": "page-c8a4555b-2c14-40c2-b67f-097dbc77a6b7.png",
+                        "gt_idx": [
+                            0
+                        ],
+                        "pred_idx": [
+                            0
+                        ],
+                        "reason": "AssertionError: can only join a started process"
+                    },
+                    {
+                        "case_name": "page-eb7308e0-1395-4444-b6a5-9d33cc3a03b2.png[gt=[0], pred=[0]]",
+                        "img_id": "page-eb7308e0-1395-4444-b6a5-9d33cc3a03b2.png",
+                        "gt_idx": [
+                            0
+                        ],
+                        "pred_idx": [
+                            0
+                        ],
+                        "reason": "AssertionError: can only join a started process"
+                    },
+                    {
+                        "case_name": "page-f6b6cfb8-3bb5-4393-b3fb-70efef72aca5.png[gt=[0], pred=[0]]",
+                        "img_id": "page-f6b6cfb8-3bb5-4393-b3fb-70efef72aca5.png",
+                        "gt_idx": [
+                            0
+                        ],
+                        "pred_idx": [
+                            0
+                        ],
+                        "reason": "AssertionError: can only join a started process"
+                    }
+                ],
+                "exception_case_count": 0,
+                "exception_cases": []
+            }
+        }
+    }
+}

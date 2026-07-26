@@ -1,0 +1,25 @@
+{
+  "name": "mineru-bench-viewer",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "MinerU 评测结果浏览器：把 results/ 下的实测数据渲染成可交互的图表站点",
+  "scripts": {
+    "data": "python ../scripts/build_site.py",
+    "predev": "npm run data",
+    "dev": "vite",
+    "prebuild": "npm run data",
+    "build": "vite build",
+    "preview": "vite preview",
+    "verify": "node scripts/verify-ui.mjs"
+  },
+  "dependencies": {
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "playwright": "^1.62.0",
+    "vite": "^6.0.7"
+  }
+}

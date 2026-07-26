@@ -1,0 +1,5 @@
+subset,transferred_source,count,raw_source_mib,generated_on_server,purpose,quality_boundary
+quality-hard,OmniDocBench original page images,296,244.2,optional single-page scanned PDFs,quality regression and complex-layout tuning,scored only on the fixed 296-page subset
+matched-native,ParseBench original native PDFs,300,53.7,no,native text-path throughput,no quality claim
+matched-raster,none,300,0.0,200 DPI raster-only PDF for every matched native PDF,OCR-path throughput,no quality claim
+matched-long,none,2 native plus 2 raster,0.0,50-page and 200-page content-matched bundles,long-document throughput and memory,no cross-page semantic claim

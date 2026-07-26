@@ -1,0 +1,59 @@
+{
+  "run_dir": "results\\3090-hybrid-medium-w64-c1-perf30-r3",
+  "comparable_samples": 30,
+  "identical_samples": 20,
+  "differing_samples": 10,
+  "differing_ratio": 0.3333333333333333,
+  "min_similarity": 0.9343869731800766,
+  "median_similarity": 0.9948467119495974,
+  "differing": [
+    {
+      "sample_id": "odb-95c0b06a26f0440a",
+      "min_similarity": 0.9343869731800766
+    },
+    {
+      "sample_id": "odb-d04dbbfa9700ce06",
+      "min_similarity": 0.9640787949015064
+    },
+    {
+      "sample_id": "odb-bf1ea2de0c817e5f",
+      "min_similarity": 0.9878706199460916
+    },
+    {
+      "sample_id": "odb-c5a77afcd6cf3759",
+      "min_similarity": 0.9930184060204914
+    },
+    {
+      "sample_id": "odb-38dc7b2e601432f8",
+      "min_similarity": 0.9932776532898757
+    },
+    {
+      "sample_id": "odb-7e892f9af1fe6dd0",
+      "min_similarity": 0.996415770609319
+    },
+    {
+      "sample_id": "odb-3ce16ca8db0ba866",
+      "min_similarity": 0.9969460468272819
+    },
+    {
+      "sample_id": "odb-f4edbe597baca1c6",
+      "min_similarity": 0.9970059880239521
+    },
+    {
+      "sample_id": "odb-7bdd5a919112374d",
+      "min_similarity": 0.9985401459854014
+    },
+    {
+      "sample_id": "odb-6187a4df24d31e5e",
+      "min_similarity": 0.9998412698412699
+    }
+  ],
+  "cross_run": [
+    {
+      "run_dir": "results\\3090-hybrid-medium-w64-c1-perf30-api",
+      "shared_samples": 30,
+      "identical_samples": 21,
+      "differing_samples": 9
+    }
+  ]
+}

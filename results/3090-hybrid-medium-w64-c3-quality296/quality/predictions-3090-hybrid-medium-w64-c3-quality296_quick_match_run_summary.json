@@ -1,0 +1,378 @@
+{
+    "save_name": "predictions-3090-hybrid-medium-w64-c3-quality296_quick_match",
+    "runtime_environment": {
+        "system": {
+            "platform": "Linux-5.15.0-136-generic-x86_64-with-glibc2.35",
+            "python_version": "3.10.12 (main, Jun 22 2026, 18:55:27) [GCC 11.4.0]",
+            "python_executable": "/root/autodl-tmp/mineru-bench/venv-odb/bin/python",
+            "python_prefix": "/root/autodl-tmp/mineru-bench/venv-odb",
+            "conda_env": "",
+            "conda_prefix": "",
+            "libc": "glibc 2.35",
+            "uname": "Linux autodl-container-8a9b418084-d3c2fee5 5.15.0-136-generic #147-Ubuntu SMP Sat Mar 15 15:53:30 UTC 2025 x86_64 x86_64",
+            "os_release": {
+                "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+                "NAME": "Ubuntu",
+                "VERSION_ID": "22.04",
+                "VERSION": "22.04.5 LTS (Jammy Jellyfish)",
+                "VERSION_CODENAME": "jammy",
+                "ID": "ubuntu",
+                "ID_LIKE": "debian",
+                "HOME_URL": "https://www.ubuntu.com/",
+                "SUPPORT_URL": "https://help.ubuntu.com/",
+                "BUG_REPORT_URL": "https://bugs.launchpad.net/ubuntu/",
+                "PRIVACY_POLICY_URL": "https://www.ubuntu.com/legal/terms-and-policies/privacy-policy",
+                "UBUNTU_CODENAME": "jammy"
+            }
+        },
+        "system_packages": {
+            "package_manager": "dpkg-query",
+            "tracked_packages": {
+                "ghostscript": "unavailable (dpkg-query: no packages found matching ghostscript)",
+                "imagemagick": "unavailable (dpkg-query: no packages found matching imagemagick)",
+                "fontconfig": "fontconfig=2.13.1-4.2ubuntu5",
+                "python3": "python3=3.10.6-1~22.04.1",
+                "python3-pip": "python3-pip=",
+                "python3-setuptools": "unavailable (dpkg-query: no packages found matching python3-setuptools)",
+                "python3-wheel": "unavailable (dpkg-query: no packages found matching python3-wheel)",
+                "texlive-base": "unavailable (dpkg-query: no packages found matching texlive-base)",
+                "texlive-binaries": "texlive-binaries=",
+                "texlive-lang-chinese": "unavailable (dpkg-query: no packages found matching texlive-lang-chinese)",
+                "texlive-lang-cjk": "unavailable (dpkg-query: no packages found matching texlive-lang-cjk)",
+                "texlive-latex-base": "unavailable (dpkg-query: no packages found matching texlive-latex-base)",
+                "texlive-latex-extra": "unavailable (dpkg-query: no packages found matching texlive-latex-extra)",
+                "texlive-fonts-recommended": "unavailable (dpkg-query: no packages found matching texlive-fonts-recommended)",
+                "texlive-plain-generic": "unavailable (dpkg-query: no packages found matching texlive-plain-generic)",
+                "latexml": "latexml="
+            }
+        },
+        "python_packages": {
+            "apted": "1.0.3",
+            "beautifulsoup4": "4.11.1",
+            "evaluate": "0.4.3",
+            "func-timeout": "4.3.5",
+            "Levenshtein": "0.25.1",
+            "loguru": "0.7.2",
+            "lxml": "4.9.1",
+            "matplotlib": "3.7.5",
+            "nltk": "3.9.1",
+            "numpy": "1.24.4",
+            "pandas": "2.0.3",
+            "Pillow": "10.4.0",
+            "pylatexenc": "2.10",
+            "PyYAML": "6.0.2",
+            "scipy": "1.10.1",
+            "tabulate": "0.9.0",
+            "tqdm": "4.67.1",
+            "pip": "unavailable",
+            "setuptools": "unavailable",
+            "wheel": "unavailable"
+        },
+        "external_tools": {
+            "pdflatex": {
+                "path": "/share/texlive/pdflatex",
+                "returncode": null,
+                "output": "unavailable (FileNotFoundError: [Errno 2] No such file or directory: '/share/texlive/pdflatex')"
+            },
+            "kpsewhich": {
+                "path": "/share/texlive/kpsewhich",
+                "returncode": null,
+                "output": "unavailable (FileNotFoundError: [Errno 2] No such file or directory: '/share/texlive/kpsewhich')"
+            },
+            "tlmgr": {
+                "path": "tlmgr",
+                "returncode": null,
+                "output": "unavailable (FileNotFoundError: [Errno 2] No such file or directory: 'tlmgr')"
+            },
+            "ghostscript": {
+                "path": "gs",
+                "returncode": null,
+                "output": "unavailable (FileNotFoundError: [Errno 2] No such file or directory: 'gs')"
+            },
+            "magick": {
+                "path": "magick",
+                "returncode": null,
+                "output": "unavailable (FileNotFoundError: [Errno 2] No such file or directory: 'magick')"
+            },
+            "convert": {
+                "path": "convert",
+                "returncode": null,
+                "output": "unavailable (FileNotFoundError: [Errno 2] No such file or directory: 'convert')"
+            },
+            "identify": {
+                "path": "identify",
+                "returncode": null,
+                "output": "unavailable (FileNotFoundError: [Errno 2] No such file or directory: 'identify')"
+            },
+            "latexmlc": {
+                "path": "latexmlc",
+                "returncode": null,
+                "output": "unavailable (FileNotFoundError: [Errno 2] No such file or directory: 'latexmlc')"
+            }
+        },
+        "texlive": {
+            "cjk_font_family": "gkai",
+            "cjk_sty": {
+                "path": "unavailable (FileNotFoundError: [Errno 2] No such file or directory: '/share/texlive/kpsewhich')",
+                "version": "unavailable",
+                "date": "",
+                "header": "",
+                "status": "not_found"
+            },
+            "cjk_font_fd": {
+                "path": "unavailable (FileNotFoundError: [Errno 2] No such file or directory: '/share/texlive/kpsewhich')",
+                "version": "unavailable",
+                "date": "",
+                "header": "",
+                "status": "not_found"
+            }
+        }
+    },
+    "stage_execution": {
+        "page_match": {
+            "workers": 6,
+            "page_count": 296,
+            "quick_match_truncated_timeout_sec": 300,
+            "match_timeout_sec": 420,
+            "fallbacks": {
+                "quick_match_timeout": {
+                    "count": 0,
+                    "cases": []
+                },
+                "page_timeout": {
+                    "count": 0,
+                    "cases": []
+                }
+            }
+        },
+        "metrics": {
+            "table": {
+                "TEDS": {
+                    "workers": 6,
+                    "timeout_sec": 120.0,
+                    "sample_count": 148,
+                    "timeout_case_count": 0,
+                    "timeout_cases": [],
+                    "error_case_count": 14,
+                    "error_cases": [
+                        {
+                            "case_name": "page-0b20ed47-7c6c-4578-bbdf-057a89a083ec.png[gt=[0], pred=[0]]",
+                            "img_id": "page-0b20ed47-7c6c-4578-bbdf-057a89a083ec.png",
+                            "gt_idx": [
+                                0
+                            ],
+                            "pred_idx": [
+                                0
+                            ],
+                            "reason": "AssertionError: can only join a started process"
+                        },
+                        {
+                            "case_name": "page-0b20ed47-7c6c-4578-bbdf-057a89a083ec.png[gt=[1], pred=[1]]",
+                            "img_id": "page-0b20ed47-7c6c-4578-bbdf-057a89a083ec.png",
+                            "gt_idx": [
+                                1
+                            ],
+                            "pred_idx": [
+                                1
+                            ],
+                            "reason": "AssertionError: can only join a started process"
+                        },
+                        {
+                            "case_name": "page-2abc2a95-d39a-48db-9b6d-f40410412694.png[gt=[0], pred=[0]]",
+                            "img_id": "page-2abc2a95-d39a-48db-9b6d-f40410412694.png",
+                            "gt_idx": [
+                                0
+                            ],
+                            "pred_idx": [
+                                0
+                            ],
+                            "reason": "AssertionError: can only join a started process"
+                        },
+                        {
+                            "case_name": "page-4319d401-c9e8-4326-9869-7572cf2e0e96.png[gt=[0], pred=[0]]",
+                            "img_id": "page-4319d401-c9e8-4326-9869-7572cf2e0e96.png",
+                            "gt_idx": [
+                                0
+                            ],
+                            "pred_idx": [
+                                0
+                            ],
+                            "reason": "AssertionError: can only join a started process"
+                        },
+                        {
+                            "case_name": "page-52e82aa9-7bd7-4683-8adc-520cae0291e0.png[gt=[0], pred=[0]]",
+                            "img_id": "page-52e82aa9-7bd7-4683-8adc-520cae0291e0.png",
+                            "gt_idx": [
+                                0
+                            ],
+                            "pred_idx": [
+                                0
+                            ],
+                            "reason": "AssertionError: can only join a started process"
+                        },
+                        {
+                            "case_name": "page-572316a1-cdf8-4c50-81d4-2e6dc13dcdce.png[gt=[0], pred=[0]]",
+                            "img_id": "page-572316a1-cdf8-4c50-81d4-2e6dc13dcdce.png",
+                            "gt_idx": [
+                                0
+                            ],
+                            "pred_idx": [
+                                0
+                            ],
+                            "reason": "AssertionError: can only join a started process"
+                        },
+                        {
+                            "case_name": "page-573c437e-c309-4483-a038-ef2f440b104a.png[gt=[0], pred=[0]]",
+                            "img_id": "page-573c437e-c309-4483-a038-ef2f440b104a.png",
+                            "gt_idx": [
+                                0
+                            ],
+                            "pred_idx": [
+                                0
+                            ],
+                            "reason": "AssertionError: can only join a started process"
+                        },
+                        {
+                            "case_name": "page-94600a77-35db-4549-b505-3dadc092b3f4.png[gt=[0], pred=[0]]",
+                            "img_id": "page-94600a77-35db-4549-b505-3dadc092b3f4.png",
+                            "gt_idx": [
+                                0
+                            ],
+                            "pred_idx": [
+                                0
+                            ],
+                            "reason": "AssertionError: can only join a started process"
+                        },
+                        {
+                            "case_name": "page-ab441454-71f1-4900-87c1-d71d5602261e.png[gt=[0], pred=[0]]",
+                            "img_id": "page-ab441454-71f1-4900-87c1-d71d5602261e.png",
+                            "gt_idx": [
+                                0
+                            ],
+                            "pred_idx": [
+                                0
+                            ],
+                            "reason": "AssertionError: can only join a started process"
+                        },
+                        {
+                            "case_name": "page-ab441454-71f1-4900-87c1-d71d5602261e.png[gt=[1], pred=[1]]",
+                            "img_id": "page-ab441454-71f1-4900-87c1-d71d5602261e.png",
+                            "gt_idx": [
+                                1
+                            ],
+                            "pred_idx": [
+                                1
+                            ],
+                            "reason": "AssertionError: can only join a started process"
+                        },
+                        {
+                            "case_name": "page-b527edec-3363-4d38-a390-2f3a307f2392.png[gt=[0], pred=[0]]",
+                            "img_id": "page-b527edec-3363-4d38-a390-2f3a307f2392.png",
+                            "gt_idx": [
+                                0
+                            ],
+                            "pred_idx": [
+                                0
+                            ],
+                            "reason": "AssertionError: can only join a started process"
+                        },
+                        {
+                            "case_name": "page-c8a4555b-2c14-40c2-b67f-097dbc77a6b7.png[gt=[0], pred=[0]]",
+                            "img_id": "page-c8a4555b-2c14-40c2-b67f-097dbc77a6b7.png",
+                            "gt_idx": [
+                                0
+                            ],
+                            "pred_idx": [
+                                0
+                            ],
+                            "reason": "AssertionError: can only join a started process"
+                        },
+                        {
+                            "case_name": "page-eb7308e0-1395-4444-b6a5-9d33cc3a03b2.png[gt=[0], pred=[0]]",
+                            "img_id": "page-eb7308e0-1395-4444-b6a5-9d33cc3a03b2.png",
+                            "gt_idx": [
+                                0
+                            ],
+                            "pred_idx": [
+                                0
+                            ],
+                            "reason": "AssertionError: can only join a started process"
+                        },
+                        {
+                            "case_name": "page-f6b6cfb8-3bb5-4393-b3fb-70efef72aca5.png[gt=[0], pred=[0]]",
+                            "img_id": "page-f6b6cfb8-3bb5-4393-b3fb-70efef72aca5.png",
+                            "gt_idx": [
+                                0
+                            ],
+                            "pred_idx": [
+                                0
+                            ],
+                            "reason": "AssertionError: can only join a started process"
+                        }
+                    ],
+                    "exception_case_count": 0,
+                    "exception_cases": []
+                }
+            }
+        }
+    },
+    "page_denominators": {
+        "text_block": {
+            "Edit_dist": {
+                "ALL": 267
+            }
+        },
+        "display_formula": {
+            "Edit_dist": {
+                "ALL": 106
+            }
+        },
+        "table": {
+            "TEDS": {
+                "ALL": 107
+            },
+            "Edit_dist": {
+                "ALL": 107
+            },
+            "TEDS_structure_only": {
+                "ALL": 107
+            }
+        },
+        "reading_order": {
+            "Edit_dist": {
+                "ALL": 293
+            }
+        }
+    },
+    "notebook_metric_summary": {
+        "source": "tools/generate_result_tables.ipynb#cell-2",
+        "metrics": {
+            "text_block_Edit_dist": {
+                "raw": 0.07425282239066473,
+                "page_denominator": 267,
+                "notebook_value": 0.07425282239066473
+            },
+            "display_formula_CDM": {
+                "raw": null,
+                "page_denominator": null,
+                "notebook_value": null
+            },
+            "table_TEDS": {
+                "raw": 0.7981663030330031,
+                "page_denominator": 107,
+                "notebook_value": 79.8166303033003
+            },
+            "table_TEDS_structure_only": {
+                "raw": 0.8286179353694096,
+                "page_denominator": 107,
+                "notebook_value": 82.86179353694097
+            },
+            "reading_order_Edit_dist": {
+                "raw": 0.20444383539376362,
+                "page_denominator": 293,
+                "notebook_value": 0.20444383539376362
+            }
+        },
+        "overall_notebook": null
+    }
+}

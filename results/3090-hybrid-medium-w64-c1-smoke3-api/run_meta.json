@@ -1,0 +1,20 @@
+{
+  "created_utc": "2026-07-25T13:42:25.377323+00:00",
+  "manifest": "/root/autodl-tmp/mineru-bench/mineru-bench-slim/manifests/server-smoke-3.csv",
+  "manifest_sha256": "5b01d31143ecb62a4d939f1ae74e3c0e00b2824fc3c27bd54d93e4a8cfa4b69e",
+  "api_url": "http://127.0.0.1:8000",
+  "transport": "api",
+  "backend": "hybrid-engine",
+  "effort": "medium",
+  "concurrency": 1,
+  "repeats": 1,
+  "warmup": 0,
+  "timeout_s": 600.0,
+  "shuffle_seed": 20260724,
+  "document_count": 3,
+  "pages_per_repeat": 3,
+  "benchmark_start_epoch": 1784986945.3776925,
+  "benchmark_end_epoch": 1784986970.018083,
+  "benchmark_wall_s": 24.640390798449516,
+  "completed_utc": "2026-07-25T13:42:50.018088+00:00"
+}
