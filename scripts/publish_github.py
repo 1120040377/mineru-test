@@ -17,10 +17,9 @@ a remote and `--push` is what actually publishes.
 from __future__ import annotations
 
 import argparse
-import json
+import csv
 import re
 import subprocess
-import sys
 from pathlib import Path
 
 WORKSPACE = Path(__file__).resolve().parent.parent
@@ -62,6 +61,7 @@ def forbidden_reason(path: str) -> str | None:
     if name.endswith("_result.json") and not name.endswith("_metric_result.json"):
         return "含逐样本 GT 与预测原文，属数据集标注"
     return None
+
 
 MAX_FILE_MIB = 10
 MAX_TOTAL_MIB = 60
@@ -170,7 +170,6 @@ def check_evidence(files: list[str]) -> list[str]:
     index = WORKSPACE / "reports" / "conclusion-index.csv"
     if not index.is_file():
         return ["reports/conclusion-index.csv 不存在"]
-    import csv
 
     tracked = set(files)
     problems = []
@@ -239,7 +238,11 @@ def run_checks() -> list[str]:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--remote", help="GitHub 仓库地址，提交前会设为 origin")
-    parser.add_argument("--branch", default="main")
+    parser.add_argument(
+        "--branch",
+        default="",
+        help="留空则沿用当前分支，避免把已推送的分支改名",
+    )
     parser.add_argument("--message", default="MinerU RTX 3090 评测工具包与实测结果")
     parser.add_argument("--push", action="store_true", help="检查并提交后推送")
     args = parser.parse_args()
@@ -261,7 +264,9 @@ def main() -> int:
         print("未指定 --remote，仅完成检查。")
         return 0
 
-    git("branch", "-M", args.branch, check=False)
+    branch = args.branch or git("rev-parse", "--abbrev-ref", "HEAD").strip() or "main"
+    if args.branch:
+        git("branch", "-M", branch, check=False)
     existing = git("remote", check=False)
     if "origin" in existing.split():
         git("remote", "set-url", "origin", args.remote)
@@ -280,8 +285,8 @@ def main() -> int:
         print("未指定 --push，停在提交这一步。")
         return 0
 
-    print(f"推送到 {args.remote} 的 {args.branch} ……")
-    output = git("push", "-u", "origin", args.branch)
+    print(f"推送到 {args.remote} 的 {branch} ……")
+    output = git("push", "-u", "origin", branch)
     print(output or "推送完成。")
     return 0
 
